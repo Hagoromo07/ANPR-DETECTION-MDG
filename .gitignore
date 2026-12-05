@@ -1,0 +1,23 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Données et résultats (vidéos volumineuses)
+input/
+output/
+eval/
+datasets_MGA/
+
+# Poids PyTorch (le modèle OpenVINO de models/ est versionné)
+*.pt
+
+# Configuration locale (peut contenir une clé d'API)
+config.yaml
+
+# Système / éditeur
+.DS_Store
+.claude/
+.vscode/
+.idea/
